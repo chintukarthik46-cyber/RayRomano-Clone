@@ -1,0 +1,34 @@
+# Ray Romano Contracting – Static Website
+
+A modern, elegant static website built using **HTML5** and **CSS3**.  
+This project represents a boutique construction company's portfolio-style website with parallax sections, testimonials, and gallery.
+
+
+## 📌 Project Overview
+
+This website is designed to showcase:
+
+- Company introduction
+- Services offered
+- Testimonials
+- Project gallery
+- Contact details
+- Smooth scroll navigation
+- Parallax background sections
+
+The layout is structured with semantic HTML and styled using custom CSS.
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- Flexbox
+- Font Awesome Icons
+- Parallax Background Effects
+- Responsive Design (Basic Media Queries)
+
+---
+
+
